@@ -1,0 +1,11 @@
+# .NET / Visual Studio
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.cache
+.vs/
+TestResults/
+coverage*/
+publish/
